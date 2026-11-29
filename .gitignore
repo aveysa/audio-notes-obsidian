@@ -25,6 +25,7 @@ scripts/test_*.py
 # Сборка плагина и выкладка в вулт
 plugin/main.js
 plugin/deploy.bat
+push.bat
 
 # Системный мусор
 Thumbs.db
