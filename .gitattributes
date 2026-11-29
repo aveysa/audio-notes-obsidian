@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Windows-скрипты требуют CRLF
+*.bat text eol=crlf
+
+# Двоичные файлы: Git не должен их трогать
+*.png binary
+*.jpg binary
+*.wav binary
+*.onnx binary
+*.xlsx binary

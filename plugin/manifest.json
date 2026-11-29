@@ -1,0 +1,9 @@
+{
+  "id": "audio-notes-obsidian",
+  "name": "Audio Notes",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Local realtime transcription of two audio channels, microphone and system audio, into a note you can edit while it records.",
+  "author": "aveysa",
+  "isDesktopOnly": true
+}

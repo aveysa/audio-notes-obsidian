@@ -1,0 +1,224 @@
+.ano-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 0 0 auto;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+  font-size: var(--font-ui-smaller);
+}
+
+.ano-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 22px;
+}
+
+.ano-row-first {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 8px;
+}
+
+.ano-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-size: var(--font-ui-smaller);
+}
+
+.ano-btn.is-stop {
+  background-color: var(--color-red);
+}
+
+.ano-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.ano-btn-icon {
+  display: flex;
+}
+
+.ano-btn-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ano-status {
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ano-panic {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+  color: var(--text-faint);
+  cursor: pointer;
+}
+
+.ano-panic:hover {
+  color: var(--text-error);
+  background-color: var(--background-modifier-hover);
+}
+
+.ano-panic svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ano-channel {
+  min-width: 0;
+}
+
+.ano-label {
+  flex: 0 0 auto;
+  width: 56px;
+  color: var(--text-muted);
+}
+
+.ano-activity {
+  display: flex;
+  flex: 0 0 auto;
+  color: var(--text-faint);
+}
+
+.ano-activity.is-active {
+  color: var(--text-success);
+}
+
+.ano-activity svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ano-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--text-muted);
+}
+
+.ano-text.is-empty {
+  opacity: 0.5;
+}
+
+.ano-diag {
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* ------------------------------------------- recognition settings window */
+
+.ano-setup-modal {
+  width: min(760px, 92vw);
+}
+
+.ano-setup-buttons {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+
+.ano-setup-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+  font-size: var(--font-ui-smaller);
+}
+
+.ano-setup-table th {
+  text-align: left;
+  padding: 4px 6px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.ano-setup-table td {
+  padding: 3px 6px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  vertical-align: middle;
+}
+
+.ano-setup-path {
+  font-family: var(--font-monospace);
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.ano-setup-key {
+  font-family: var(--font-monospace);
+}
+
+.ano-setup-doc {
+  font-family: var(--font-interface);
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  white-space: normal;
+  max-width: 34em;
+  margin-top: 2px;
+}
+
+.ano-setup-as-is {
+  font-family: var(--font-monospace);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.ano-setup-input {
+  width: 100%;
+}
+
+.ano-setup-check {
+  width: auto;
+}
+
+.ano-setup-table td.is-new {
+  background-color: var(--background-modifier-success);
+}
+
+.ano-setup-table td.is-edited {
+  box-shadow: inset 2px 0 0 var(--interactive-accent);
+}
+
+.ano-setup-hint {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin: 4px 0;
+}
+
+.ano-setup-status {
+  color: var(--text-normal);
+  font-size: var(--font-ui-smaller);
+  min-height: 1.4em;
+  margin: 8px 0;
+}
+
+.ano-setup-footer {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}

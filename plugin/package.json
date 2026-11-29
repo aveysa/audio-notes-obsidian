@@ -1,0 +1,21 @@
+{
+  "name": "audio-notes-obsidian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Obsidian plugin for local two-channel live transcription",
+  "author": "aveysa",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.3.3"
+  },
+  "allowScripts": {
+    "esbuild@0.20.2": true
+  }
+}

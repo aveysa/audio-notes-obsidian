@@ -1,0 +1,15 @@
+# Python 3.10 или новее.
+# Проверено на Python 3.14.5, Windows 10.
+
+# Распознавание речи
+sherpa-onnx==2.0.2
+
+# Захват звука: микрофон и системный звук (WASAPI loopback)
+sounddevice==0.5.6
+SoundCard==0.4.6
+
+# Локальный WebSocket между Python и плагином Obsidian
+websockets==17.4
+
+# Числа
+numpy==2.5.5

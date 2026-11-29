@@ -1,0 +1,32 @@
+# Окружение и сборка
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Личные настройки и данные
+config.json
+/models/
+/runtime/
+/audio/
+_local/
+.idea/
+
+# Локальные документы проекта
+AGENTS.md
+ANO_паспорт 0.9.txt
+passport.master.md
+ANO_статистика_метрик.xlsx
+
+# Локальные тестовые скрипты, в публикацию не идут
+scripts/test_*.py
+
+# Сборка плагина и выкладка в вулт
+plugin/main.js
+plugin/deploy.bat
+
+# Системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
