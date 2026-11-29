@@ -93,7 +93,11 @@ In the plugin settings set **Project folder** to the folder you cloned: it conta
    Press **Save** afterwards. The values take effect on the next recording start.
 3. Press **Start recording**.
 
-![Settings window](docs/screenshots/settings.png)
+![Recognition settings window](docs/screenshots/settings.png)
+
+The same place is reached from the plugin settings tab, where the button opens the window:
+
+![Plugin settings tab](docs/screenshots/plugin-settings.png)
 
 ## Using it
 
